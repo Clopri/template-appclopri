@@ -1,0 +1,7 @@
+{
+    "name": "clopri/templateapp",
+    "version": "1.0.0",
+    "require": {
+        "clopri/appsdk": "^1.0"
+    }
+}

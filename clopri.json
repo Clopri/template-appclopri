@@ -1,0 +1,9 @@
+{
+    "packageId": "com.example.app",
+    "version": "1.0.0",
+    "name": "Example app",
+    "author": "@author",
+    "description": "Exmple app Clopri.",
+    "icon": "./assets/icon.png",
+    "app": "./src/app.php"
+}
